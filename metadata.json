@@ -1,0 +1,6 @@
+{
+  "name": "NutriCalc AI",
+  "description": "A professional digital health assistant that calculates your TDEE and analyzes food nutrients from text or images.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": []
+}
